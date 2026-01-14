@@ -1,0 +1,15 @@
+SequentialKNN(Query,Case,Retrieval,Size);
+if K>z1;
+the Return Sort(Z3);
+Z1<-----------------1 To  K
+Do Insert (<Case,q)>Z3);
+K3<------------------------Case1,Q;
+For i<--------------------------------(K+1) to Z3;
+Do Z<------------------------------------------K3;
+Then Z1<---------------------------------Insert(<CASE,Z3>REST));
+Return Reverse(Z3);
+New List;
+If Second(New Pair)<Second First List;
+Then Return CONS(New pair,LIST);
+Else Return CONS(First-List,RESET))
+METRIS SPACES13
